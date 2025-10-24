@@ -1,0 +1,136 @@
+@import "tailwindcss";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+   font-family: 'Roboto', sans-serif;
+ 
+
+}
+#div1{
+  margin-left: 98px;
+}
+header{
+  margin-top: 33px;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+#searchbar{
+border: 1px solid #00000033;
+width: 183px;
+height: 25px;
+margin-left: 69px;
+}
+#btn{
+  margin-left: 7px;
+}
+#box{
+margin-left: 16px;
+border: 1px solid #00000033;
+
+}
+#img1{
+  margin-left: 7px;
+  margin-top: 4px;
+  margin-bottom: 5px;
+}
+#box1{
+  margin-left: 9px;
+}
+#div2{
+margin-left: 40px;
+margin-top: 15px;
+
+}
+#img3{
+  margin-top: 16px;
+  
+}
+#img4{
+  margin-top: 146px;
+  border-radius: 15px;
+  
+}
+#img5{
+  margin-top: 146px;
+  border-radius: 15px;
+}
+#img6{
+  margin-top: 146px;
+  border-radius: 15px;
+}
+#div3{
+  margin-left: 242px;
+  margin-top: 64px;
+}
+#sixty{
+  height: 46px;
+  width: 58px;
+  border: hidden;
+  border-radius: 10px;
+  background: #DFDFDF;
+;
+}
+#dollar{
+  margin-bottom: 17px;
+  margin-left: 6px;
+}
+#sevem{
+  margin-right: 6px;
+}
+#save{
+  margin-left: 10px;
+}
+#two{
+ 
+  margin-left: 5px;
+}
+#arr{
+  margin-top: 6px;
+  margin-left: px;
+}
+#qty{
+  width: 52px;
+  height: 46px;
+  border-radius: 10px;
+  border: 1px solid #DFDFDF;
+ 
+;
+}
+#but{
+  margin-left: 10px;
+  margin-right: 11px;
+  
+  
+}
+#addbtn{
+  margin-left: 15px;
+ 
+}
+#cart{
+   border: hidden;
+  border-radius: 10px;
+
+}
+#last{
+  margin-top: 5px;
+}
+#use{
+  margin-top: 23px;
+  margin-left: 10px;
+}
+#alex{
+  margin-top: 26px;
+  margin-left: 9px;
+}
+#star{
+  margin-top: 17px;
+  
+}
+#arrow{
+  margin-top: 10px;
+}
+
